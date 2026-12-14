@@ -94,7 +94,7 @@ published: true
 
 <h2>Knowing When to Broaden the Conversation</h2>
 
-<p>In an earlier article, <em>The Exceptional Advisor</em>, I reflected on some of the qualities I've come to admire in the advisors I've worked with throughout my career.</p>
+<p>In an earlier article, <a href="https://www.resolve-advisory.com/insights/the-exceptional-advisor/"><em>The Exceptional Advisor</em></a>, I reflected on some of the qualities I've come to admire in the advisors I've worked with throughout my career.</p>
 
 <p><strong>The value of a trusted advisor is not limited to what they know. It also includes knowing when, and with whom, to broaden the conversation.</strong></p>
 
