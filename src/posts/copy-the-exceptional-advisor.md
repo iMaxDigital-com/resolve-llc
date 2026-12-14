@@ -1,5 +1,5 @@
 ---
-title: Copy The Exceptional Advisor
+title: The Exceptional Advisor
 slug: the-exceptional-advisor
 description: What distinguishes an exceptional advisor? Drawing on more than four decades in financial services, investing and business, I reflect on the qualities of the advisors I've most admired and how they have shaped my philosophy of judgment advisory.
 date: 2026-12-14T11:25:00
